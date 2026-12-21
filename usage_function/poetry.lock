@@ -177,14 +177,14 @@ azure-core = ">=1.32.0"
 
 [[package]]
 name = "azure-mgmt-costmanagement"
-version = "5.0.0"
+version = "5.1.0"
 description = "Microsoft Azure Costmanagement Management Client Library for Python"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "azure_mgmt_costmanagement-5.0.0-py3-none-any.whl", hash = "sha256:c4a6d25ebead9b68f8c05b3aed8630416acf9a9752e6c49c982bd4ca62400d69"},
-    {file = "azure_mgmt_costmanagement-5.0.0.tar.gz", hash = "sha256:ca0a9c1394052b1ec07afc3826f0f3d84fe7419b65c7ebfe9ae9de4e3ab62696"},
+    {file = "azure_mgmt_costmanagement-5.1.0-py3-none-any.whl", hash = "sha256:5ce914c61fab2a4377a236f808d12440fc852915b7fa66d1acc66ac5bec3e25b"},
+    {file = "azure_mgmt_costmanagement-5.1.0.tar.gz", hash = "sha256:657290c758e3a59f0c8f3365c9e45647f1986336fd90b3a217e8096256b69c83"},
 ]
 
 [package.dependencies]
